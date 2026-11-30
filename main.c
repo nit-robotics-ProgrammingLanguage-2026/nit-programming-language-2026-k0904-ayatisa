@@ -1,11 +1,11 @@
-#include <stdio.h>
+#include <stdio.h>    
 
 #define BUFFER_SIZE 100
 /* ASCIIコードにおいて英小文字('a'〜'z')と英大文字('A'〜'Z')の差は32(0x20)である。
  * 小文字の文字コードから32を引くと対応する大文字になり、
  * 大文字の文字コードに32を足すと対応する小文字になる。 */
 #define CASE_OFFSET 32
-
+   
 int main(void) {
     char input_text[BUFFER_SIZE];
 
